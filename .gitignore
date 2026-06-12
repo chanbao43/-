@@ -1,0 +1,27 @@
+# 不需要上传的文件
+Project1/
+test_animation.py
+
+# Python 虚拟环境
+venv/
+.venv/
+
+# Manim 渲染输出
+media/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# LaTeX 编译缓存
+*.aux
+*.log
+*.dvi
+*.svg
